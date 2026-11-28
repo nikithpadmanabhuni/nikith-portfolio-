@@ -242,17 +242,22 @@ main,footer,.site-header{position:relative;z-index:1}
 .buddy-body{position:absolute;left:50%;bottom:16%;width:44%;height:62%;transform:translateX(-50%);animation:buddyBob 2.6s ease-in-out infinite;transform-origin:50% 100%}
 @keyframes buddyBob{0%,100%{margin-bottom:0}50%{margin-bottom:6px}}
 .buddy-head{position:absolute;left:50%;top:0;width:52%;aspect-ratio:1;transform:translateX(-50%);background:#f2c79b;border-radius:50%;z-index:3;transition:transform .18s ease-out}
-.buddy-cap{position:absolute;left:-6%;top:-14%;width:112%;height:46%;background:#5b6472;border-radius:60px 60px 14px 14px}
-.buddy-cap::after{content:"";position:absolute;left:-16%;bottom:-4px;width:52%;height:12px;background:#3c424c;border-radius:8px}
+.buddy-cap{position:absolute;left:-4%;top:-16%;width:108%;height:48%;background:#14161c;border-radius:60px 60px 14px 14px}
+.buddy-cap::after{content:"";position:absolute;left:-14%;bottom:-4px;width:52%;height:12px;background:#0b0d12;border-radius:8px}
+.buddy-cap::before{content:"";position:absolute;left:50%;top:22%;width:16%;aspect-ratio:1;transform:translateX(-50%);background:var(--gold);border-radius:50%}
 .buddy-eye{position:absolute;top:44%;width:17%;aspect-ratio:1;background:#fff;border-radius:50%}
 .buddy-eye.left{left:24%}.buddy-eye.right{right:24%}
 .buddy-eye .pupil{position:absolute;left:50%;top:50%;width:52%;aspect-ratio:1;background:#1c1c22;border-radius:50%;transform:translate(-50%,-50%)}
 .buddy-mouth{position:absolute;left:50%;bottom:16%;width:34%;height:16%;transform:translateX(-50%);border-bottom:3px solid #8a5a33;border-radius:50%}
-.buddy-torso{position:absolute;left:50%;top:34%;width:78%;height:42%;transform:translateX(-50%);background:#26302a;border-radius:22% 22% 14% 14%;z-index:2}
-.buddy-arm{position:absolute;top:38%;width:15%;height:38%;background:#26302a;border-radius:20px;z-index:1;transform-origin:50% 8%;transition:transform .25s ease}
+.buddy-torso{position:absolute;left:50%;top:34%;width:78%;height:42%;transform:translateX(-50%);background:linear-gradient(180deg,#1d2440,#141a30);border-radius:22% 22% 14% 14%;z-index:2;overflow:hidden}
+.buddy-torso::before{content:"";position:absolute;left:50%;top:0;width:34%;height:52%;transform:translateX(-50%);background:#f5ead6;clip-path:polygon(0 0,100% 0,50% 100%)}
+.buddy-torso::after{content:"";position:absolute;left:50%;top:6%;width:9%;height:34%;transform:translateX(-50%);background:linear-gradient(180deg,var(--flame),var(--ember));border-radius:4px}
+.buddy-arm{position:absolute;top:38%;width:15%;height:38%;background:#1d2440;border-radius:20px;z-index:1;transform-origin:50% 8%;transition:transform .25s ease}
+.buddy-arm::after{content:"";position:absolute;left:50%;bottom:-9%;width:78%;aspect-ratio:1;transform:translateX(-50%);background:#f2c79b;border-radius:50%}
 .buddy-arm.left{left:2%;transform:rotate(14deg)}
 .buddy-arm.right{right:2%;transform:rotate(-14deg)}
-.buddy-leg{position:absolute;bottom:0;width:22%;height:26%;background:#3d4450;border-radius:8px;z-index:1}
+.buddy-leg{position:absolute;bottom:0;width:22%;height:26%;background:#232a3d;border-radius:8px 8px 4px 4px;z-index:1}
+.buddy-leg::after{content:"";position:absolute;left:-8%;bottom:-2px;width:116%;height:22%;background:#0b0d12;border-radius:6px}
 .buddy-leg.left{left:24%}.buddy-leg.right{right:24%}
 .buddy-shadow{position:absolute;left:50%;bottom:10%;width:52%;height:7%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%);border-radius:50%}
 .buddy.jump .buddy-body{animation:buddyJump .7s ease}
