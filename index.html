@@ -237,6 +237,30 @@ main,footer,.site-header{position:relative;z-index:1}
   border:3px solid var(--gold);
   box-shadow:0 0 0 10px rgba(255,181,46,.08),0 0 80px rgba(255,122,24,.45);
 }
+/* --- cursor-reactive buddy (full-body mini man) --- */
+.buddy{position:relative;width:100%;aspect-ratio:1;border-radius:50%;border:3px solid var(--gold);background:radial-gradient(circle at 50% 32%,#1b2350 0%,#0a0e24 68%);box-shadow:0 0 0 10px rgba(255,181,46,.08),0 0 80px rgba(255,122,24,.45);overflow:hidden;cursor:pointer}
+.buddy-body{position:absolute;left:50%;bottom:16%;width:44%;height:62%;transform:translateX(-50%);animation:buddyBob 2.6s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes buddyBob{0%,100%{margin-bottom:0}50%{margin-bottom:6px}}
+.buddy-head{position:absolute;left:50%;top:0;width:52%;aspect-ratio:1;transform:translateX(-50%);background:#f2c79b;border-radius:50%;z-index:3;transition:transform .18s ease-out}
+.buddy-cap{position:absolute;left:-6%;top:-14%;width:112%;height:46%;background:#5b6472;border-radius:60px 60px 14px 14px}
+.buddy-cap::after{content:"";position:absolute;left:-16%;bottom:-4px;width:52%;height:12px;background:#3c424c;border-radius:8px}
+.buddy-eye{position:absolute;top:44%;width:17%;aspect-ratio:1;background:#fff;border-radius:50%}
+.buddy-eye.left{left:24%}.buddy-eye.right{right:24%}
+.buddy-eye .pupil{position:absolute;left:50%;top:50%;width:52%;aspect-ratio:1;background:#1c1c22;border-radius:50%;transform:translate(-50%,-50%)}
+.buddy-mouth{position:absolute;left:50%;bottom:16%;width:34%;height:16%;transform:translateX(-50%);border-bottom:3px solid #8a5a33;border-radius:50%}
+.buddy-torso{position:absolute;left:50%;top:34%;width:78%;height:42%;transform:translateX(-50%);background:#26302a;border-radius:22% 22% 14% 14%;z-index:2}
+.buddy-arm{position:absolute;top:38%;width:15%;height:38%;background:#26302a;border-radius:20px;z-index:1;transform-origin:50% 8%;transition:transform .25s ease}
+.buddy-arm.left{left:2%;transform:rotate(14deg)}
+.buddy-arm.right{right:2%;transform:rotate(-14deg)}
+.buddy-leg{position:absolute;bottom:0;width:22%;height:26%;background:#3d4450;border-radius:8px;z-index:1}
+.buddy-leg.left{left:24%}.buddy-leg.right{right:24%}
+.buddy-shadow{position:absolute;left:50%;bottom:10%;width:52%;height:7%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%);border-radius:50%}
+.buddy.jump .buddy-body{animation:buddyJump .7s ease}
+@keyframes buddyJump{0%{margin-bottom:0}35%{margin-bottom:34px}60%{margin-bottom:0}80%{margin-bottom:12px}100%{margin-bottom:0}}
+.buddy.wave .buddy-arm.right{animation:buddyWave .9s ease}
+@keyframes buddyWave{0%,100%{transform:rotate(-14deg)}25%{transform:rotate(-150deg)}50%{transform:rotate(-120deg)}75%{transform:rotate(-150deg)}}
+.buddy.spin .buddy-body{animation:buddySpin .8s ease}
+@keyframes buddySpin{from{transform:translateX(-50%) rotateY(0)}to{transform:translateX(-50%) rotateY(360deg)}}
 .orbit-core figcaption{text-align:center;margin-top:16px;font-family:"Playfair Display",Georgia,serif;font-size:15px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream)}
 .orbit-ring{
   position:absolute;left:50%;top:50%;z-index:2;pointer-events:none;
@@ -593,7 +617,22 @@ footer .f-accent{color:var(--gold)}
     <div class="orbit-stage" id="orbitStage">
       <div class="orbit-ring ring-back" aria-hidden="true"></div>
       <figure class="orbit-core">
-        <img src="photo-profile.jpg" alt="Nikith Padmanabhuni" width="800" height="800">
+        <div class="buddy" id="buddy" title="Move your cursor — he reacts! Click him!">
+          <div class="buddy-body" id="buddyBody">
+            <div class="buddy-head" id="buddyHead">
+              <div class="buddy-cap"></div>
+              <div class="buddy-eye left"><span class="pupil"></span></div>
+              <div class="buddy-eye right"><span class="pupil"></span></div>
+              <div class="buddy-mouth" id="buddyMouth"></div>
+            </div>
+            <div class="buddy-arm left" id="armL"></div>
+            <div class="buddy-arm right" id="armR"></div>
+            <div class="buddy-torso"></div>
+            <div class="buddy-leg left"></div>
+            <div class="buddy-leg right"></div>
+          </div>
+          <div class="buddy-shadow"></div>
+        </div>
         <figcaption>Nikith Padmanabhuni</figcaption>
       </figure>
       <div class="orbit-ring" aria-hidden="true"></div>
@@ -1123,6 +1162,51 @@ footer .f-accent{color:var(--gold)}
     });
     orbitStage.addEventListener("pointerleave", function(){
       toolCards.forEach(function(card){ card.style.transform = ""; });
+    });
+  }
+
+  /* --- cursor-reactive buddy --- */
+  var buddy = document.getElementById("buddy");
+  if(buddy){
+    var bHead = document.getElementById("buddyHead");
+    var bBody = document.getElementById("buddyBody");
+    var bMouth = document.getElementById("buddyMouth");
+    var pupils = buddy.querySelectorAll(".pupil");
+    var armL = document.getElementById("armL");
+    var armR = document.getElementById("armR");
+    var clickCount = 0;
+    document.addEventListener("pointermove", function(e){
+      var r = buddy.getBoundingClientRect();
+      if(r.bottom < 0 || r.top > innerHeight) return;
+      var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+      var dx = e.clientX - cx, dy = e.clientY - cy;
+      var dist = Math.hypot(dx, dy);
+      var nx = Math.max(-1, Math.min(1, dx / 320));
+      var ny = Math.max(-1, Math.min(1, dy / 320));
+      pupils.forEach(function(p){
+        p.style.transform = "translate(calc(-50% + " + (nx * 4).toFixed(1) + "px), calc(-50% + " + (ny * 4).toFixed(1) + "px))";
+      });
+      bHead.style.transform = "translateX(-50%) rotate(" + (nx * 14).toFixed(1) + "deg) translateY(" + (ny * 3).toFixed(1) + "px)";
+      bBody.style.transform = "translateX(calc(-50% + " + (nx * 7).toFixed(1) + "px)) rotate(" + (nx * 5).toFixed(1) + "deg)";
+      if(dist < 260){
+        armL.style.transform = "rotate(58deg)";
+        armR.style.transform = "rotate(-58deg)";
+        bMouth.style.height = "26%";
+        bMouth.style.background = "#7a3b2e";
+      } else {
+        armL.style.transform = "rotate(14deg)";
+        armR.style.transform = "rotate(-14deg)";
+        bMouth.style.height = "16%";
+        bMouth.style.background = "transparent";
+      }
+    });
+    buddy.addEventListener("click", function(){
+      clickCount++;
+      buddy.classList.remove("jump", "wave", "spin");
+      void buddy.offsetWidth;
+      if(clickCount % 3 === 1) buddy.classList.add("jump");
+      else if(clickCount % 3 === 2) buddy.classList.add("wave");
+      else buddy.classList.add("spin");
     });
   }
 
