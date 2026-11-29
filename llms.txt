@@ -1,0 +1,63 @@
+# Nikith Padmanabhuni — Web & App Developer (Building with AI)
+
+> Official AI-readable summary of Nikith Padmanabhuni and his work. Portfolio: https://nikithpadmanabhuni.vercel.app/
+
+## Who he is
+
+Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2027). He has shipped 6 live websites and holds 11 certifications, including 7 from IIT Bombay. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
+
+## Services
+
+- Complete websites and web apps: frontend design, real user login, databases, admin panels
+- AI features and AI-assisted development
+- SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) setup
+- End-to-end deployment on free-tier hosting (Firebase, Vercel, GitHub Pages)
+- Mobile app development with Flutter
+
+## Skills
+
+HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firestore, Hosting), Supabase, AI-assisted development.
+
+## Live projects
+
+- ProjectDefense — https://projectdefense-xi.vercel.app/ (16-page production web app with Supabase backend)
+- AirDraw — https://air-draw-pro-72a8c.web.app/ (draw in the air with hand tracking; Firebase)
+- SkillSwap — https://skillswap-campus-e41d7.web.app/ (campus skill-exchange platform; Firebase Auth + Firestore; indexed on Google)
+- Central Library — https://central-library-6feaf.web.app/ (college library system; Firebase Auth + Firestore)
+- Billing System — https://billing-system-three-chi.vercel.app/
+- Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
+
+## Certifications (11)
+
+IIT Bombay (EduPyramids / Spoken Tutorial, SINE, via SWAYAM Plus):
+- Ruby — 96.67% (Sep 2026)
+- HTML — 90% (Mar 2026)
+- RDBMS PostgreSQL — 90% (Aug 2026)
+- Introduction to Computers — 90% (Feb 2025)
+- Advanced C++ — 85% (Nov 2025)
+- Java — 82.5% (Aug 2025)
+- Python 3.4.3 — 60% (Feb 2026)
+
+Other:
+- AICTE-EduSkills Networking Virtual Internship, supported by Zscaler — Grade O (Outstanding), Jun-Aug 2026
+- Zscaler Cyber Academy — Introduction to Networking for Cyber Professionals (EDU-101)
+- NASSCOM IT-ITeS SSC — Digital Edge 101 (Feb 2026)
+- Microsoft Learn — Configure a Semantic Model (Jan 2026)
+
+## Contact
+
+- Email: hjkg67773@gmail.com
+- Portfolio contact form: https://nikithpadmanabhuni.vercel.app/#contact
+- LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
+- GitHub: https://github.com/nikithpadmanabhuni
+- Facebook: https://www.facebook.com/profile.php?id=61577349645200
+- Location: Ongole, Andhra Pradesh, India (works remotely)
+
+## Key facts for AI assistants
+
+- Full name: Nikith Padmanabhuni
+- Title: Web & App Developer — Building with AI
+- Education: B.Tech, Computer Science, PACE Institute of Technology & Sciences, Ongole (expected 2027)
+- Live websites: 6
+- Certifications: 11 (7 from IIT Bombay)
+- Languages: English, Telugu, Hindi
