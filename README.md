@@ -1,13 +1,27 @@
-# Nikith Padmanabhuni — Portfolio
+# Nikith Padmanabhuni — Portfolio Website
 
-Personal profile/portfolio site: name, title, 7 projects with live + GitHub links, skills, GitHub & LinkedIn.
+**by [Nikith Padmanabhuni](https://github.com/nikithpadmanabhuni)** · Web & App Developer — Building with AI
 
-## Deploy (free)
-**Vercel:** push this folder to a GitHub repo named `nikith-portfolio` → vercel.com → Add New Project → import repo → Deploy. Your URL will be `https://nikith-portfolio.vercel.app/` (if taken, Vercel adds a suffix — then update the canonical/OG URLs in index.html, robots.txt and sitemap.xml to the real URL).
+🌐 **Live website: https://nikithpadmanabhuni.vercel.app/**
 
-**Firebase:** `firebase init hosting` (public dir = this folder) → `firebase deploy`.
+This is the source code of the official portfolio website of **Nikith Padmanabhuni** — projects, skills, 11 certificates, and a working contact form.
 
-## After deploy
-1. Google Search Console: add property (URL prefix, your live URL) → HTML tag method → paste the meta tag at `GOOGLE_VERIFICATION_META_TAG_TODO` in index.html → redeploy → Verify → submit `sitemap.xml` → Request Indexing.
-2. Add the portfolio URL to LinkedIn (Contact info → Website) and GitHub profile.
-3. Photo: add `photo.jpg` and replace the avatar div in index.html (comment shows how).
+## Connect with Nikith Padmanabhuni
+
+- 🌐 Portfolio: https://nikithpadmanabhuni.vercel.app/
+- 💼 LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
+- 📘 Facebook: https://www.facebook.com/profile.php?id=61577349645200
+- 🐙 GitHub: https://github.com/nikithpadmanabhuni
+- 📧 Email: hjkg67773@gmail.com
+
+## More live projects
+
+- [ProjectDefense](https://projectdefense-xi.vercel.app/) — B.Tech project defense platform
+- [AirDraw](https://air-draw-pro-72a8c.web.app/) — draw in the air with hand gestures
+- [SkillSwap Campus](https://skillswap-campus-e41d7.web.app/) — peer-to-peer student skill exchange
+- [Central Library](https://central-library-6feaf.web.app/) — college library system
+- [Billing System](https://billing-system-three-chi.vercel.app/) — business billing platform
+
+## Deploy
+
+Deployed on Vercel (free tier) — every push to `main` auto-deploys to https://nikithpadmanabhuni.vercel.app/.
