@@ -733,6 +733,152 @@ body.egg-on main{filter:invert(1)}
   .credits-view{height:auto;-webkit-mask-image:none;mask-image:none}
   .bar-fill{transition:none}
 }
+
+/* ================= v6 upgrade layer: pass 2 — title card, dust, viewfinder, slate, shutters, filter, journey, lightbox ================= */
+
+/* --- custom film-strip scrollbar --- */
+html{scrollbar-width:thin;scrollbar-color:#ffffff #000000}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:#000000;background-image:radial-gradient(circle at 6.5px 6px,rgba(255,255,255,.4) 2px,transparent 2.8px);background-size:13px 17px}
+::-webkit-scrollbar-thumb{background:#ffffff;border:2px solid #000000;background-image:radial-gradient(circle at 50% 50%,#000000 1.5px,transparent 2.1px);background-size:9px 13px}
+::-webkit-scrollbar-thumb:hover{background:#bdbdbd}
+
+/* --- opening title card + shutter wipe (after the countdown) --- */
+.js #preloader{clip-path:inset(0 0 0 0);transition:clip-path .65s cubic-bezier(.76,0,.24,1),transform .65s cubic-bezier(.76,0,.24,1)}
+#preloader.shutter{clip-path:inset(50.2% 0 50.2% 0)}
+#preloader .pre-count,#preloader .pre-name,#preloader .pre-bar{transition:opacity .35s ease,transform .35s ease}
+#preloader.title-on .pre-count,#preloader.title-on .pre-name,#preloader.title-on .pre-bar{opacity:0;transform:translateY(-8px)}
+.titlecard{
+  position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  opacity:0;transform:scale(.985);pointer-events:none;text-align:center;padding:0 20px;
+  transition:opacity .5s ease .15s,transform .5s ease .15s;
+}
+#preloader.title-on .titlecard{opacity:1;transform:scale(1)}
+.tc-small{font-size:13px;font-weight:700;letter-spacing:.5em;text-transform:uppercase;color:#bdbdbd}
+.tc-name{font-weight:900;font-stretch:118%;text-transform:uppercase;font-size:clamp(30px,6vw,64px);line-height:1.02}
+.tc-rule{width:min(240px,50vw);height:2px;background:var(--paper)}
+.tc-film{font-size:clamp(14px,2.4vw,20px);font-weight:700;letter-spacing:.62em;text-transform:uppercase}
+
+/* --- page-wide dust + scratch canvas --- */
+#dust{position:fixed;inset:0;width:100%;height:100%;z-index:88;pointer-events:none}
+
+/* --- viewfinder cursor: corner brackets that frame what you hover --- */
+#viewfinder{
+  position:fixed;top:0;left:0;width:48px;height:48px;pointer-events:none;z-index:301;
+  mix-blend-mode:difference;opacity:0;transition:opacity .3s ease,width .25s ease,height .25s ease;
+}
+#viewfinder i{position:absolute;width:14px;height:14px;border:2px solid #ffffff}
+#viewfinder i:nth-child(1){top:0;left:0;border-right:none;border-bottom:none}
+#viewfinder i:nth-child(2){top:0;right:0;border-left:none;border-bottom:none}
+#viewfinder i:nth-child(3){bottom:0;left:0;border-right:none;border-top:none}
+#viewfinder i:nth-child(4){bottom:0;right:0;border-left:none;border-top:none}
+#viewfinder.grow{width:80px;height:80px}
+
+/* --- draw pad becomes a film slate: white chalk on black --- */
+.draw-wrap{background:var(--ink)}
+#drawPad{background:#050505}
+.draw-hint{top:30px;color:#9a9a9a}
+.slate-head{display:flex;align-items:stretch;border-bottom:2px solid var(--paper);background:var(--ink)}
+.slate-stripes{flex:1;min-height:26px;background:repeating-linear-gradient(45deg,#ffffff 0 14px,#000000 14px 28px)}
+.slate-meta{display:flex;align-items:center;padding:6px 14px;font-weight:800;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+@media (max-width:560px){.slate-meta{font-size:10.5px;letter-spacing:.1em;padding:6px 8px}}
+
+/* --- chapter shutter wipe: black bars close over each chapter card, then open --- */
+.chapter .ch-shutter{position:absolute;left:0;right:0;height:50.5%;background:#000000;z-index:4;pointer-events:none;transition:transform .75s cubic-bezier(.76,0,.24,1)}
+.chapter .ch-shutter.top{top:0;transform-origin:50% 0}
+.chapter .ch-shutter.bottom{bottom:0;transform-origin:50% 100%}
+.chapter.in .ch-shutter{transform:scaleY(0)}
+
+/* --- project filter --- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.filter-btn[aria-pressed="true"]{background:var(--paper);color:var(--ink)}
+.filter-hide{opacity:0!important;pointer-events:none}
+.filter-off{display:none!important}
+.row{transition:background .18s ease,color .18s ease,transform .18s ease,opacity .3s ease}
+.featured{transition:opacity .3s ease}
+
+/* --- the journey: horizontal film-strip timeline that fills on scroll --- */
+.journey{position:relative;padding:40px 0 8px;--jf:0%}
+.journey-rail{
+  position:absolute;left:0;right:0;top:18px;height:14px;border:1.5px solid var(--paper);
+  background:#050505;overflow:hidden;
+}
+.journey-rail::before{
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background-image:radial-gradient(circle at 8px 7px,rgba(255,255,255,.55) 2.4px,transparent 3.2px);
+  background-size:22px 14px;background-repeat:repeat-x;
+}
+.journey-fill{position:absolute;left:0;top:0;bottom:0;width:var(--jf);background:var(--paper)}
+.journey-list{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:18px;position:relative}
+.journey-item{opacity:.42;transition:opacity .5s ease;padding-top:34px;position:relative}
+.journey-item::before{
+  content:"";position:absolute;top:-22px;left:0;width:11px;height:11px;border-radius:50%;
+  background:var(--ink);border:2px solid var(--paper);transition:background .4s ease,transform .4s ease;
+}
+.journey-item.lit{opacity:1}
+.journey-item.lit::before{background:var(--paper);transform:scale(1.25)}
+.journey-item .j-date{display:block;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--graphite);margin-bottom:7px}
+.journey-item strong{display:block;font-weight:800;font-stretch:110%;font-size:16.5px;line-height:1.25;margin-bottom:6px}
+.journey-item .j-desc{display:block;color:var(--graphite);font-size:13.5px;line-height:1.45}
+@media (max-width:900px){
+  .journey{padding:6px 0 6px 34px}
+  .journey-rail{left:6px;right:auto;top:0;bottom:0;width:14px;height:auto}
+  .journey-rail::before{background-image:radial-gradient(circle at 7px 8px,rgba(255,255,255,.55) 2.4px,transparent 3.2px);background-size:14px 22px;background-repeat:repeat-y}
+  .journey-fill{left:0;right:0;top:0;bottom:auto;width:auto;height:var(--jf)}
+  .journey-list{grid-template-columns:1fr;gap:26px}
+  .journey-item{padding-top:0}
+  .journey-item::before{top:5px;left:-34px}
+}
+
+/* --- certificate lightbox --- */
+.cert-card img{cursor:zoom-in}
+#certLightbox{
+  position:fixed;inset:0;z-index:500;background:rgba(0,0,0,.94);
+  display:none;align-items:center;justify-content:center;padding:22px;
+}
+#certLightbox.open{display:flex}
+.lb-frame{max-width:min(1020px,94vw);display:flex;flex-direction:column;gap:12px}
+#certLightbox img{
+  width:100%;max-height:76vh;object-fit:contain;background:#ffffff;border:2px solid var(--paper);
+}
+.lb-cap{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
+.lb-cap strong{font-weight:900;font-stretch:112%;font-size:18px}
+.lb-cap span{color:var(--graphite);font-size:14px}
+.lb-count{font-variant-numeric:tabular-nums;font-weight:700}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2}
+.lb-prev{left:14px}
+.lb-next{right:14px}
+.lb-close{position:absolute;top:14px;right:14px;z-index:2}
+@media (max-width:640px){
+  .lb-nav{top:auto;bottom:14px;transform:none}
+  .lb-prev{left:14px}
+  .lb-next{right:14px}
+  #certLightbox img{max-height:66vh}
+}
+
+/* --- director's cut overlay (konami easter egg) --- */
+#directorsCut{
+  position:fixed;inset:0;z-index:600;background:#000000;display:none;
+  align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer;
+}
+#directorsCut.open{display:flex}
+#directorsCut .dc-inner{max-width:640px}
+#directorsCut .dc-small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.5em;text-transform:uppercase;color:var(--graphite);margin-bottom:16px}
+#directorsCut h2{font-size:clamp(34px,7vw,72px);font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:1.02}
+#directorsCut .dc-rule{width:min(240px,50vw);height:2px;background:var(--paper);margin:20px auto}
+#directorsCut p{color:#d9d9d9;font-size:16.5px}
+#directorsCut .dc-hint{margin-top:18px;font-size:13px;color:var(--graphite);letter-spacing:.14em;text-transform:uppercase}
+
+.services{will-change:transform}
+
+@media (prefers-reduced-motion:reduce){
+  #dust,#viewfinder{display:none!important}
+  .chapter .ch-shutter{display:none!important}
+  #preloader{clip-path:none!important}
+  .titlecard{display:none!important}
+  .journey-item{opacity:1}
+  .journey-fill{width:100%}
+}
 </style>
 </head>
 <body>
@@ -742,9 +888,15 @@ body.egg-on main{filter:invert(1)}
   <div class="pre-count" id="preCount">3</div>
   <div class="pre-name">Nikith<span>Padmanabhuni</span></div>
   <div class="pre-bar"><i></i></div>
+  <div class="titlecard" aria-hidden="true">
+    <span class="tc-small">A</span>
+    <span class="tc-name">Nikith Padmanabhuni</span>
+    <span class="tc-rule"></span>
+    <span class="tc-film">Film</span>
+  </div>
 </div>
 <script>
-(function(){var p=document.getElementById("preloader");if(!p)return;var done=false;var num=document.getElementById("preCount");var n=3;var tick=null;function finish(){if(done)return;done=true;if(tick)clearInterval(tick);document.documentElement.classList.add("loaded");p.classList.add("done");setTimeout(function(){if(p.parentNode)p.parentNode.removeChild(p)},700);}if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){finish();return;}if(num){tick=setInterval(function(){n--;if(n<1){clearInterval(tick);tick=null;}else{num.textContent=n;}},300);}window.addEventListener("load",function(){setTimeout(finish,650)});setTimeout(finish,1600);p.addEventListener("click",finish);})();
+(function(){var p=document.getElementById("preloader");if(!p)return;var done=false;var timers=[];function later(fn,ms){timers.push(setTimeout(fn,ms));}function clearAll(){timers.forEach(clearTimeout);timers=[];}function finishAll(){if(done)return;done=true;clearAll();document.documentElement.classList.add("loaded");p.classList.add("shutter");setTimeout(function(){if(p.parentNode)p.parentNode.removeChild(p)},700);}if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){finishAll();return;}var num=document.getElementById("preCount");var n=3;var tick=setInterval(function(){n--;if(n<1){clearInterval(tick);if(!done){p.classList.add("title-on");later(finishAll,1050);}}else if(num){num.textContent=n;}},320);later(finishAll,3200);p.addEventListener("click",finishAll);})();
 </script>
 <header class="site-header">
   <a class="brand" href="#top" aria-label="Nikith Padmanabhuni — home"><span class="brand-mark">NP</span><span>Nikith Padmanabhuni</span></a>
@@ -813,6 +965,7 @@ body.egg-on main{filter:invert(1)}
       <p>A tiny taste of AirDraw — drag to draw, right here.</p>
     </div>
     <div class="draw-wrap">
+      <div class="slate-head" aria-hidden="true"><span class="slate-stripes"></span><span class="slate-meta">Scene 01 · Take 1 · Draw in the Air</span><span class="slate-stripes"></span></div>
       <canvas id="drawPad" aria-label="Drawing canvas. Drag with your mouse or finger to draw."></canvas>
       <div class="draw-hint" id="drawHint" aria-hidden="true">Drag to draw</div>
     </div>
@@ -832,7 +985,13 @@ body.egg-on main{filter:invert(1)}
       <p>Products I designed, built and shipped — most of them live and free to use.</p>
     </div>
 
-    <article class="featured">
+    <div class="filter-bar" role="group" aria-label="Filter projects">
+      <button class="btn btn-sm filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="btn btn-sm filter-btn" type="button" data-filter="web" aria-pressed="false">Web Apps</button>
+      <button class="btn btn-sm filter-btn" type="button" data-filter="tools" aria-pressed="false">Tools</button>
+    </div>
+
+    <article class="featured" data-cat="web">
       <p class="kind">Flagship · Live product</p>
       <h3>ProjectDefense</h3>
       <p>A certified exam &amp; viva defense simulator for B.Tech students. Practice against realistic AI examiner personas, take proctored mock exams, solve recruitment coding challenges, check your resume, and follow a 30-day sprint — completely free, forever.</p>
@@ -844,7 +1003,7 @@ body.egg-on main{filter:invert(1)}
     </article>
 
     <div class="index">
-      <article class="row">
+      <article class="row" data-cat="tools">
         <div>
           <p class="kind">AI · Computer Vision</p>
           <h3>AirDraw</h3>
@@ -858,7 +1017,7 @@ body.egg-on main{filter:invert(1)}
           </div>
         </div>
       </article>
-      <article class="row">
+      <article class="row" data-cat="web">
         <div>
           <p class="kind">Business Tool</p>
           <h3>Billing System</h3>
@@ -872,7 +1031,7 @@ body.egg-on main{filter:invert(1)}
           </div>
         </div>
       </article>
-      <article class="row">
+      <article class="row" data-cat="web">
         <div>
           <p class="kind">E-commerce</p>
           <h3>Shop</h3>
@@ -885,7 +1044,7 @@ body.egg-on main{filter:invert(1)}
           </div>
         </div>
       </article>
-      <article class="row">
+      <article class="row" data-cat="web">
         <div>
           <p class="kind">Mobile App</p>
           <h3>Library</h3>
@@ -898,7 +1057,7 @@ body.egg-on main{filter:invert(1)}
           </div>
         </div>
       </article>
-      <article class="row">
+      <article class="row" data-cat="web">
         <div>
           <p class="kind">Campus Platform</p>
           <h3>SkillSwap</h3>
@@ -911,7 +1070,7 @@ body.egg-on main{filter:invert(1)}
           </div>
         </div>
       </article>
-      <article class="row">
+      <article class="row" data-cat="tools">
         <div>
           <p class="kind">AI Assistant</p>
           <h3>Alex AI</h3>
@@ -1021,6 +1180,26 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
     <p class="cert-hint" aria-hidden="true">Drag the film strip — it rolls on its own</p>
   </section>
 
+  <div class="chapter" aria-hidden="true"><span class="ch-no">Chapter 05</span><span class="ch-title">The Journey</span><span class="ch-rule"></span></div>
+
+  <section id="journey" class="section" data-ghost="Journey">
+    <div class="section-head">
+      <h2>The journey</h2>
+      <p>From first certificate to six live websites — the story so far, frame by frame.</p>
+    </div>
+    <div class="journey" id="journeyTrack">
+      <div class="journey-rail" aria-hidden="true"><div class="journey-fill"></div></div>
+      <ol class="journey-list">
+        <li class="journey-item"><span class="j-date">Feb 2025</span><strong>First IIT Bombay certificate</strong><span class="j-desc">Introduction to Computers — 90%. The opening frame.</span></li>
+        <li class="journey-item"><span class="j-date">2025</span><strong>More IIT Bombay certifications</strong><span class="j-desc">Java (82.5%) and Advanced C++ (85%) added to the reel.</span></li>
+        <li class="journey-item"><span class="j-date">Jun – Aug 2026</span><strong>Networking internship — Grade O</strong><span class="j-desc">AICTE–EduSkills virtual internship, supported by Zscaler. Outstanding.</span></li>
+        <li class="journey-item"><span class="j-date">Sep 2026</span><strong>Ruby — 96.67%</strong><span class="j-desc">Highest-scoring certification yet, from IIT Bombay.</span></li>
+        <li class="journey-item"><span class="j-date">Nov 2026</span><strong>Six live websites shipped</strong><span class="j-desc">ProjectDefense, AirDraw, SkillSwap, Library, Billing System and this portfolio — all real, all live.</span></li>
+        <li class="journey-item"><span class="j-date">Now</span><strong>Building with AI</strong><span class="j-desc">Available for projects and collaborations. The next scene is yours.</span></li>
+      </ol>
+    </div>
+  </section>
+
   <div class="big-name" aria-hidden="true"><span class="bn bn-outline">Nikith</span><span class="bn bn-fill">Nikith</span></div>
 
   <div class="marquee marquee-light" aria-hidden="true"><div class="marquee-track">
@@ -1086,6 +1265,26 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
 <div id="rowPreview" aria-hidden="true"><strong></strong><span></span></div>
 <div id="eggToast" role="status">Easter egg unlocked — you found the secret.</div>
 <button id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 64 64" aria-hidden="true"><circle class="ring-bg" cx="32" cy="32" r="28"></circle><circle class="ring-fg" cx="32" cy="32" r="28"></circle></svg><span aria-hidden="true">↑</span></button>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div id="viewfinder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div id="certLightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+  <button class="btn btn-sm lb-close" id="lbClose" type="button">Close ✕</button>
+  <button class="btn btn-sm lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous certificate">← Prev</button>
+  <button class="btn btn-sm lb-nav lb-next" id="lbNext" type="button" aria-label="Next certificate">Next →</button>
+  <figure class="lb-frame">
+    <img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+    <figcaption class="lb-cap"><strong id="lbTitle"></strong><span id="lbSub"></span><span class="lb-count" id="lbCount"></span></figcaption>
+  </figure>
+</div>
+<div id="directorsCut" role="dialog" aria-modal="true" aria-label="Director's Cut easter egg">
+  <div class="dc-inner">
+    <span class="dc-small">Secret Scene Unlocked</span>
+    <h2>Director's Cut</h2>
+    <div class="dc-rule"></div>
+    <p>You found the hidden scene. Thanks for watching till the end credits.</p>
+    <p class="dc-hint">Click or press ESC to return to the film</p>
+  </div>
+</div>
 
 <script>
 (function(){
@@ -1145,7 +1344,7 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
       var p = document.getElementById("preloader");
       if(p && p.parentNode) p.parentNode.removeChild(p);
     }
-  }, 2200);
+  }, 3400);
 
   if(reduce) return;
   html.classList.add("anim");
@@ -1469,7 +1668,7 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
 
   /* --- scroll-velocity skew + big-name fill + canvas parallax --- */
   var indexEl = document.querySelector(".index");
-  var featuredEl = document.querySelector(".featured");
+  var servicesEl = document.querySelector(".services");
   var bigName = document.querySelector(".big-name");
   var lastY = window.scrollY || 0, skew = 0, skewTarget = 0;
   function scrollFx(){
@@ -1487,6 +1686,7 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
   }
   window.addEventListener("scroll", function(){ requestAnimationFrame(scrollFx); }, {passive: true});
   scrollFx();
+  var skewApplied = false;
   (function skewLoop(){
     requestAnimationFrame(skewLoop);
     skew += (skewTarget - skew) * 0.12;
@@ -1494,10 +1694,12 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
     if(Math.abs(skew) > 0.01){
       var t = "skewY(" + skew.toFixed(2) + "deg)";
       if(indexEl) indexEl.style.transform = t;
-      if(featuredEl) featuredEl.style.transform = t;
-    } else {
+      if(servicesEl) servicesEl.style.transform = t;
+      skewApplied = true;
+    } else if(skewApplied){
       if(indexEl) indexEl.style.transform = "";
-      if(featuredEl) featuredEl.style.transform = "";
+      if(servicesEl) servicesEl.style.transform = "";
+      skewApplied = false;
     }
   })();
 
@@ -1641,7 +1843,7 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
       if(s.length === 1){
         pctx.beginPath();
         pctx.arc(s[0].x * PW, s[0].y * PH, Math.max(1.2, s[0].w * PW / 2), 0, 6.2832);
-        pctx.fillStyle = "#000000"; pctx.fill();
+        pctx.fillStyle = "#ffffff"; pctx.fill();
         return;
       }
       var mid = {x: (s[0].x + s[1].x) / 2 * PW, y: (s[0].y + s[1].y) / 2 * PH};
@@ -1677,7 +1879,7 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
       PW = Math.max(1, r.width); PH = Math.max(1, r.height);
       pad.width = Math.round(PW * dpr); pad.height = Math.round(PH * dpr);
       pctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      pctx.lineCap = "round"; pctx.lineJoin = "round"; pctx.strokeStyle = "#000000";
+      pctx.lineCap = "round"; pctx.lineJoin = "round"; pctx.strokeStyle = "#ffffff"; pctx.shadowColor = "rgba(255,255,255,.55)"; pctx.shadowBlur = 1.5;
       renderAll();
     }
     function pos(e){
@@ -1738,7 +1940,7 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
       var out = document.createElement("canvas");
       out.width = pad.width; out.height = pad.height;
       var octx = out.getContext("2d");
-      octx.fillStyle = "#ffffff"; octx.fillRect(0, 0, out.width, out.height);
+      octx.fillStyle = "#050505"; octx.fillRect(0, 0, out.width, out.height);
       octx.drawImage(pad, 0, 0);
       var a = document.createElement("a");
       a.href = out.toDataURL("image/png");
@@ -2268,6 +2470,248 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
       if(!gTick){ gTick = true; requestAnimationFrame(ghostFx); }
     }, {passive: true});
     ghostFx();
+  }
+})();
+</script>
+<script>
+/* ===== v6 layer: dust & scratches, viewfinder, chapter shutters, project filter, journey, cert lightbox, director's cut ===== */
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fine = window.matchMedia("(pointer: fine)").matches;
+
+  /* --- page-wide film dust + occasional scratch lines (subtle, cheap) --- */
+  var dust = document.getElementById("dust");
+  if(dust && dust.getContext && !reduce){
+    var dctx = dust.getContext("2d");
+    var DW = 0, DH = 0, specks = [], scratch = null, nextScratch = 0;
+    var DDPR = Math.min(window.devicePixelRatio || 1, 1.25);
+    function dSize(){
+      DW = window.innerWidth; DH = window.innerHeight;
+      dust.width = Math.round(DW * DDPR); dust.height = Math.round(DH * DDPR);
+      dctx.setTransform(DDPR, 0, 0, DDPR, 0, 0);
+      var n = Math.min(46, Math.max(18, Math.round(DW * DH / 42000)));
+      specks = [];
+      for(var i = 0; i < n; i++){
+        specks.push({x: Math.random() * DW, y: Math.random() * DH, r: Math.random() * 1.3 + 0.4,
+          vx: (Math.random() - .5) * .12, vy: -(Math.random() * .14 + .03),
+          a: Math.random() * .12 + .05, ph: Math.random() * 6.28});
+      }
+    }
+    dSize();
+    var dRz;
+    window.addEventListener("resize", function(){ clearTimeout(dRz); dRz = setTimeout(dSize, 180); });
+    var dRunning = true;
+    document.addEventListener("visibilitychange", function(){ dRunning = !document.hidden; });
+    (function dLoop(ts){
+      requestAnimationFrame(dLoop);
+      if(!dRunning) return;
+      var t = ts || 0;
+      dctx.clearRect(0, 0, DW, DH);
+      for(var i = 0; i < specks.length; i++){
+        var s = specks[i];
+        s.x += s.vx + Math.sin(t * 0.0004 + s.ph) * 0.05;
+        s.y += s.vy;
+        if(s.y < -4){ s.y = DH + 4; s.x = Math.random() * DW; }
+        if(s.x < -4) s.x = DW + 4;
+        if(s.x > DW + 4) s.x = -4;
+        dctx.beginPath(); dctx.arc(s.x, s.y, s.r, 0, 6.2832);
+        dctx.fillStyle = "rgba(255,255,255," + s.a.toFixed(3) + ")"; dctx.fill();
+      }
+      if(!scratch && t > nextScratch){
+        scratch = {x: Math.random() * DW, until: t + 130 + Math.random() * 90, a: 0.05 + Math.random() * 0.08};
+        nextScratch = t + 2600 + Math.random() * 3600;
+      }
+      if(scratch){
+        if(t > scratch.until) scratch = null;
+        else {
+          dctx.beginPath();
+          dctx.moveTo(scratch.x + (Math.random() - .5) * 2, 0);
+          dctx.lineTo(scratch.x + (Math.random() - .5) * 2, DH);
+          dctx.strokeStyle = "rgba(255,255,255," + scratch.a.toFixed(3) + ")";
+          dctx.lineWidth = 1; dctx.stroke();
+        }
+      }
+    })(0);
+  }
+
+  /* --- viewfinder cursor: corner brackets frame whatever you hover --- */
+  var vf = document.getElementById("viewfinder");
+  if(vf && fine && !reduce){
+    var vx = -100, vy = -100, vtx = -100, vty = -100, vShown = false;
+    document.addEventListener("pointermove", function(e){
+      vtx = e.clientX; vty = e.clientY;
+      if(!vShown){ vShown = true; vf.style.opacity = "1"; vx = vtx; vy = vty; }
+      var t = (e.target && e.target.closest) ? e.target.closest("a,button,input,textarea,label,.cert-card,.row") : null;
+      vf.classList.toggle("grow", !!t);
+    }, {passive: true});
+    (function vfLoop(){
+      requestAnimationFrame(vfLoop);
+      vx += (vtx - vx) * 0.14;
+      vy += (vty - vy) * 0.14;
+      vf.style.transform = "translate3d(" + vx.toFixed(1) + "px," + vy.toFixed(1) + "px,0) translate(-50%,-50%)";
+    })();
+    document.addEventListener("pointerleave", function(){ vf.style.opacity = "0"; vShown = false; });
+  }
+
+  /* --- chapter shutter wipe: black bars retract as each chapter card arrives --- */
+  if(!reduce){
+    document.querySelectorAll(".chapter").forEach(function(ch){
+      var top = document.createElement("div");
+      top.className = "ch-shutter top"; top.setAttribute("aria-hidden", "true");
+      var bot = document.createElement("div");
+      bot.className = "ch-shutter bottom"; bot.setAttribute("aria-hidden", "true");
+      ch.appendChild(top); ch.appendChild(bot);
+    });
+  }
+
+  /* --- project filter: All / Web Apps / Tools --- */
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  var filterCards = Array.prototype.slice.call(document.querySelectorAll("#work [data-cat]"));
+  if(filterBtns.length && filterCards.length){
+    var hideTimers = new WeakMap();
+    function applyFilter(f){
+      filterCards.forEach(function(card){
+        var match = f === "all" || card.getAttribute("data-cat") === f;
+        var pending = hideTimers.get(card);
+        if(pending){ clearTimeout(pending); hideTimers.delete(card); }
+        if(match){
+          card.classList.remove("filter-off");
+          requestAnimationFrame(function(){
+            requestAnimationFrame(function(){ card.classList.remove("filter-hide"); });
+          });
+        } else if(reduce){
+          card.classList.add("filter-hide", "filter-off");
+        } else {
+          card.classList.add("filter-hide");
+          hideTimers.set(card, setTimeout(function(){ card.classList.add("filter-off"); }, 310));
+        }
+      });
+    }
+    filterBtns.forEach(function(btn){
+      btn.addEventListener("click", function(){
+        filterBtns.forEach(function(b){ b.setAttribute("aria-pressed", "false"); });
+        btn.setAttribute("aria-pressed", "true");
+        applyFilter(btn.getAttribute("data-filter"));
+      });
+    });
+  }
+
+  /* --- the journey: film-strip timeline fills as you scroll --- */
+  var journey = document.getElementById("journeyTrack");
+  if(journey){
+    var jItems = journey.querySelectorAll(".journey-item");
+    if(reduce){
+      journey.style.setProperty("--jf", "100%");
+      jItems.forEach(function(it){ it.classList.add("lit"); });
+    } else {
+      var jTick = false;
+      function jFx(){
+        var r = journey.getBoundingClientRect();
+        var vh = window.innerHeight || 1;
+        var p = (vh * 0.82 - r.top) / (r.height + vh * 0.45);
+        p = Math.max(0, Math.min(1, p));
+        journey.style.setProperty("--jf", (p * 100).toFixed(1) + "%");
+        jItems.forEach(function(it, i){
+          it.classList.toggle("lit", p >= (i + 0.35) / jItems.length);
+        });
+        jTick = false;
+      }
+      window.addEventListener("scroll", function(){ if(!jTick){ jTick = true; requestAnimationFrame(jFx); } }, {passive: true});
+      window.addEventListener("resize", function(){ if(!jTick){ jTick = true; requestAnimationFrame(jFx); } });
+      jFx();
+    }
+  }
+
+  /* --- certificate lightbox: click a frame to see it full-screen --- */
+  var lb = document.getElementById("certLightbox");
+  var certGridEl = document.getElementById("certGrid");
+  if(lb && certGridEl){
+    var lbImg = document.getElementById("lbImg");
+    var lbTitle = document.getElementById("lbTitle");
+    var lbSub = document.getElementById("lbSub");
+    var lbCount = document.getElementById("lbCount");
+    var lbClose = document.getElementById("lbClose");
+    var lbPrev = document.getElementById("lbPrev");
+    var lbNext = document.getElementById("lbNext");
+    var certs = [];
+    certGridEl.querySelectorAll('.cert-card:not([aria-hidden="true"])').forEach(function(card){
+      var a = card.querySelector("a");
+      var img = card.querySelector("img");
+      var strong = card.querySelector("figcaption strong");
+      var sub = card.querySelector("figcaption span");
+      if(a) certs.push({
+        src: a.getAttribute("href"),
+        alt: img ? img.getAttribute("alt") || "" : "",
+        title: strong ? strong.textContent : "",
+        sub: sub ? sub.textContent : ""
+      });
+    });
+    var lbIndex = 0, lbLastFocus = null;
+    function lbShow(i){
+      if(!certs.length) return;
+      lbIndex = ((i % certs.length) + certs.length) % certs.length;
+      var c = certs[lbIndex];
+      lbImg.src = c.src;
+      lbImg.alt = c.alt;
+      lbTitle.textContent = c.title;
+      lbSub.textContent = c.sub;
+      lbCount.textContent = (lbIndex + 1) + " / " + certs.length;
+    }
+    function lbOpen(i){
+      lbLastFocus = document.activeElement;
+      lbShow(i);
+      lb.classList.add("open");
+      document.body.style.overflow = "hidden";
+      if(lbClose) lbClose.focus();
+    }
+    function lbCloseFn(){
+      lb.classList.remove("open");
+      document.body.style.overflow = "";
+      if(lbLastFocus && lbLastFocus.focus) lbLastFocus.focus();
+    }
+    certGridEl.addEventListener("click", function(e){
+      var a = (e.target && e.target.closest) ? e.target.closest("a") : null;
+      if(!a) return;
+      var href = a.getAttribute("href");
+      var idx = -1;
+      for(var i = 0; i < certs.length; i++){ if(certs[i].src === href){ idx = i; break; } }
+      if(idx < 0) return; /* unknown link: let it behave normally */
+      e.preventDefault();
+      lbOpen(idx);
+    });
+    if(lbClose) lbClose.addEventListener("click", lbCloseFn);
+    if(lbPrev) lbPrev.addEventListener("click", function(){ lbShow(lbIndex - 1); });
+    if(lbNext) lbNext.addEventListener("click", function(){ lbShow(lbIndex + 1); });
+    lb.addEventListener("click", function(e){ if(e.target === lb) lbCloseFn(); });
+    document.addEventListener("keydown", function(e){
+      if(!lb.classList.contains("open")) return;
+      if(e.key === "Escape") lbCloseFn();
+      else if(e.key === "ArrowLeft") lbShow(lbIndex - 1);
+      else if(e.key === "ArrowRight") lbShow(lbIndex + 1);
+    });
+    var touchX = null;
+    lb.addEventListener("touchstart", function(e){ touchX = e.changedTouches[0].clientX; }, {passive: true});
+    lb.addEventListener("touchend", function(e){
+      if(touchX === null) return;
+      var dx = e.changedTouches[0].clientX - touchX;
+      if(Math.abs(dx) > 42) lbShow(lbIndex + (dx < 0 ? 1 : -1));
+      touchX = null;
+    }, {passive: true});
+  }
+
+  /* --- director's cut: konami code opens the secret scene --- */
+  var dc = document.getElementById("directorsCut");
+  if(dc){
+    var seq2 = ["ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight", "b", "a"], ki2 = 0;
+    function dcOpen(){ dc.classList.add("open"); document.body.style.overflow = "hidden"; }
+    function dcClose(){ dc.classList.remove("open"); document.body.style.overflow = ""; }
+    document.addEventListener("keydown", function(e){
+      if(dc.classList.contains("open") && e.key === "Escape"){ dcClose(); return; }
+      ki2 = (e.key === seq2[ki2]) ? ki2 + 1 : (e.key === seq2[0] ? 1 : 0);
+      if(ki2 === seq2.length){ ki2 = 0; dcOpen(); }
+    });
+    dc.addEventListener("click", dcClose);
   }
 })();
 </script>
