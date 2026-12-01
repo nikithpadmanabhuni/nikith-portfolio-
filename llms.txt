@@ -4,7 +4,7 @@
 
 ## Who he is
 
-Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2027). He has shipped 6 live websites and holds 11 certifications, including 7 from IIT Bombay. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
+Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2027). He has shipped 8 live websites and holds 11 certifications, including 7 from IIT Bombay. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
 
 ## Services
 
@@ -25,6 +25,8 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - SkillSwap — https://skillswap-campus-e41d7.web.app/ (campus skill-exchange platform; Firebase Auth + Firestore; indexed on Google)
 - Central Library — https://central-library-6feaf.web.app/ (college library system; Firebase Auth + Firestore)
 - Billing System — https://billing-system-three-chi.vercel.app/
+- SHOP — https://shop-xi-pink.vercel.app/ (multi-shop retail POS & ERP with GST billing, inventory and payroll)
+- Alex AI — https://alex-ai-0gxa.onrender.com/ (JARVIS-style personal AI assistant with voice, memory and web search)
 - Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
 
 ## Certifications (11)
@@ -58,6 +60,6 @@ Other:
 - Full name: Nikith Padmanabhuni
 - Title: Web & App Developer — Building with AI
 - Education: B.Tech, Computer Science, PACE Institute of Technology & Sciences, Ongole (expected 2027)
-- Live websites: 6
+- Live websites: 8
 - Certifications: 11 (7 from IIT Bombay)
 - Languages: English, Telugu, Hindi
