@@ -8,7 +8,7 @@ Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India,
 
 ## Services
 
-- Complete websites and web apps: frontend design, real user login, databases, admin panels
+- Complete websites: frontend design, real user login, databases, admin panels
 - AI features and AI-assisted development
 - SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) setup
 - End-to-end deployment on free-tier hosting (Firebase, Vercel, GitHub Pages)
@@ -20,7 +20,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 
 ## Live projects
 
-- ProjectDefense — https://projectdefense-xi.vercel.app/ (16-page production web app with Supabase backend)
+- ProjectDefense — https://projectdefense-xi.vercel.app/ (16-page production website with Supabase backend)
 - AirDraw — https://air-draw-pro-72a8c.web.app/ (draw in the air with hand tracking; Firebase)
 - SkillSwap — https://skillswap-campus-e41d7.web.app/ (campus skill-exchange platform; Firebase Auth + Firestore; indexed on Google)
 - Central Library — https://central-library-6feaf.web.app/ (college library system; Firebase Auth + Firestore)
