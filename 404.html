@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>404 — Scene Not Found | Nikith Padmanabhuni</title>
+<meta name="description" content="This page could not be found on the official portfolio of Nikith Padmanabhuni, Web & App Developer building with AI. made by nikith padmanabhuni.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    background:#000000;color:#ffffff;
+    font-family:'Archivo',Arial,sans-serif;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:24px;position:relative;overflow:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.85) 100%);
+  }
+  .frame{position:fixed;inset:14px;border:1px solid #2b2b2b;pointer-events:none}
+  .rec{
+    position:fixed;top:28px;left:30px;font-size:12px;letter-spacing:.25em;color:#bdbdbd;
+    display:flex;align-items:center;gap:8px;
+  }
+  .rec i{width:9px;height:9px;border-radius:50%;background:#ffffff;display:inline-block;animation:blink 1.2s steps(1) infinite}
+  @keyframes blink{50%{opacity:.15}}
+  .code{
+    font-size:clamp(96px,22vw,200px);font-weight:900;line-height:.95;letter-spacing:.02em;
+    font-stretch:125%;
+  }
+  .scene{
+    margin-top:10px;font-size:clamp(15px,3.4vw,22px);font-weight:700;
+    letter-spacing:.45em;text-transform:uppercase;color:#e8e8e8;
+  }
+  .rule{width:72px;height:1px;background:#ffffff;margin:26px auto;opacity:.7}
+  p.line{max-width:520px;color:#bdbdbd;font-size:16px;line-height:1.6}
+  .btn{
+    display:inline-block;margin-top:32px;padding:14px 34px;background:#ffffff;color:#000000;
+    font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;
+    border:2px solid #ffffff;transition:background .2s ease,color .2s ease;
+  }
+  .btn:hover,.btn:focus-visible{background:#000000;color:#ffffff}
+  .credit{margin-top:44px;font-size:13px;color:#8a8a8a}
+  .credit a{color:#d6d6d6}
+  @media (prefers-reduced-motion:reduce){.rec i{animation:none}}
+</style>
+</head>
+<body>
+  <div class="frame" aria-hidden="true"></div>
+  <span class="rec" aria-hidden="true"><i></i>REC</span>
+  <main>
+    <div class="code" aria-hidden="true">404</div>
+    <h1 class="scene">Scene Not Found</h1>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="line">This page was cut from the final film. Head back to the portfolio of Nikith Padmanabhuni — Web &amp; App Developer, building with AI.</p>
+    <a class="btn" href="/">Back to Portfolio</a>
+    <p class="credit">made by nikith padmanabhuni · <a href="https://nikithpadmanabhuni.vercel.app/">Portfolio</a></p>
+  </main>
+</body>
+</html>

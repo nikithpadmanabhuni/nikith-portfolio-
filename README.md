@@ -4,7 +4,7 @@
 
 🌐 **Live website: https://nikithpadmanabhuni.vercel.app/**
 
-This is the source code of the official portfolio website of **Nikith Padmanabhuni** — projects, skills, 11 certificates, and a working contact form.
+This is the source code of the official portfolio website of **Nikith Padmanabhuni** — projects, skills, 12 certificates, and a working contact form.
 
 ## Connect with Nikith Padmanabhuni
 
@@ -21,6 +21,8 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 - [SkillSwap Campus](https://skillswap-campus-e41d7.web.app/) — peer-to-peer student skill exchange
 - [Central Library](https://central-library-6feaf.web.app/) — college library system
 - [Billing System](https://billing-system-three-chi.vercel.app/) — business billing platform
+- [SHOP](https://shop-xi-pink.vercel.app/) — multi-shop retail POS & ERP with GST billing
+- [Alex AI](https://alex-ai-0gxa.onrender.com/) — JARVIS-style personal AI assistant with voice and web search
 
 ## Deploy
 
