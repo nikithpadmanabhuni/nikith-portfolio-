@@ -23,6 +23,7 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 - [Billing System](https://billing-system-three-chi.vercel.app/) — business billing platform
 - [SHOP](https://shop-xi-pink.vercel.app/) — multi-shop retail POS & ERP with GST billing
 - [Alex AI](https://alex-ai-0gxa.onrender.com/) — JARVIS-style personal AI assistant with voice and web search
+- [StudyLens](https://study-lens-nikith.vercel.app/) — free all-in-one study app: camera OCR, spaced-repetition flashcards, quizzes, planner, focus timer ([GitHub](https://github.com/nikithpadmanabhuni/studylens))
 
 ## Deploy
 
