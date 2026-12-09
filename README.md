@@ -10,7 +10,7 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 
 - 🌐 Portfolio: https://nikithpadmanabhuni.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
-- 📘 Facebook: https://www.facebook.com/profile.php?id=61577349645200
+- 📘 Facebook: https://www.facebook.com/profile.php?id=61597209383918
 - 🐙 GitHub: https://github.com/nikithpadmanabhuni
 - 📧 Email: hjkg67773@gmail.com
 
