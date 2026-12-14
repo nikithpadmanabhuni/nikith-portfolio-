@@ -21,7 +21,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 ## Live projects
 
 - ProjectDefense — https://projectdefense-xi.vercel.app/ (16-page production website with Supabase backend)
-- AirDraw — https://air-draw-pro-72a8c.web.app/ (draw in the air with hand tracking; Firebase)
+- AirDraw Pro (layers, symmetry/kaleidoscope, auto-shapes, GIF export, voice commands) — https://air-draw-pro-72a8c.web.app/ (draw in the air with hand tracking; Firebase)
 - SkillSwap — https://skillswap-campus-e41d7.web.app/ (campus skill-exchange platform; Firebase Auth + Firestore; indexed on Google)
 - Central Library — https://central-library-6feaf.web.app/ (college library system; Firebase Auth + Firestore)
 - Billing System — https://billing-system-three-chi.vercel.app/

@@ -17,7 +17,7 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 ## More live projects
 
 - [ProjectDefense](https://projectdefense-xi.vercel.app/) — B.Tech project defense platform
-- [AirDraw](https://air-draw-pro-72a8c.web.app/) — draw in the air with hand gestures
+- [AirDraw Pro (layers, symmetry/kaleidoscope, auto-shapes, GIF export, voice commands)](https://air-draw-pro-72a8c.web.app/) — draw in the air with hand gestures
 - [SkillSwap Campus](https://skillswap-campus-e41d7.web.app/) — peer-to-peer student skill exchange
 - [Central Library](https://central-library-6feaf.web.app/) — college library system
 - [Billing System](https://billing-system-three-chi.vercel.app/) — business billing platform
