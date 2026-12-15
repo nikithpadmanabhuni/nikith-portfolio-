@@ -31,7 +31,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - IsItReal — https://isitreal-nikith.vercel.app/ (free scam checker: paste message/link/job offer or scan screenshot/QR, SCAM/SUSPICIOUS/LOOKS REAL in 8 languages, rescue guide, official worldwide cyber-security links; GitHub: https://github.com/nikithpadmanabhuni/isitreal)
 - Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
 
-## Certifications (11)
+## Certifications (12)
 
 IIT Bombay (EduPyramids / Spoken Tutorial, SINE, via SWAYAM Plus):
 - Ruby — 96.67% (Sep 2026)
@@ -47,6 +47,7 @@ Other:
 - Zscaler Cyber Academy — Introduction to Networking for Cyber Professionals (EDU-101)
 - NASSCOM IT-ITeS SSC — Digital Edge 101 (Feb 2026)
 - Microsoft Learn — Configure a Semantic Model (Jan 2026)
+- NPTEL (IIT Kharagpur, via SWAYAM) — Introduction to Internet of Things — 55% (Jul-Oct 2026)
 
 ## Contact
 
@@ -63,5 +64,5 @@ Other:
 - Title: Web & App Developer — Building with AI
 - Education: B.Tech, Computer Science, PACE Institute of Technology & Sciences, Ongole (expected 2028)
 - Live websites: 10
-- Certifications: 11 (7 from IIT Bombay)
+- Certifications: 12 (7 from IIT Bombay)
 - Languages: English, Telugu, Hindi
