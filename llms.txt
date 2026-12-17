@@ -4,7 +4,7 @@
 
 ## Who he is
 
-Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 10 live websites and holds 12 certifications, including 7 from IIT Bombay and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
+Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 11 live websites and holds 12 certifications, including 7 from IIT Bombay and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
 
 ## Services
 
@@ -28,6 +28,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - SHOP — https://shop-xi-pink.vercel.app/ (multi-shop retail POS & ERP with GST billing, inventory and payroll)
 - Alex AI — https://alex-ai-0gxa.onrender.com/ (JARVIS-style personal AI assistant with voice, memory and web search)
 - StudyLens — https://study-lens-nikith.vercel.app/ (free all-in-one study app: camera OCR, spaced-repetition flashcards, quiz generator, planner, focus timer, offline PWA; GitHub: https://github.com/nikithpadmanabhuni/studylens)
+- GestureDesk — https://gesturedesk-nikith.vercel.app/ (hand-control workstation, camera hand tracking, pinch to click/drag windows; GitHub: https://github.com/nikithpadmanabhuni/gesturedesk)
 - All Free Things — https://all-free-things-nikith.vercel.app/ (free courses, free AI websites, student offers, tested links, daily updates; GitHub: https://github.com/nikithpadmanabhuni/all-free-things)
 - Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
 
@@ -60,6 +61,6 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Full name: Nikith Padmanabhuni
 - Title: Web & App Developer — Building with AI
 - Education: B.Tech, Computer Science, PACE Institute of Technology & Sciences, Ongole (expected 2028)
-- Live websites: 10
+- Live websites: 11
 - Certifications: 12 (7 from IIT Bombay)
 - Languages: English, Telugu, Hindi
