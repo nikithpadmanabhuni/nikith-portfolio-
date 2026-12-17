@@ -350,10 +350,19 @@ a{color:inherit}
 .service h3{font-size:21px;font-weight:800;font-stretch:110%;margin-bottom:10px}
 .service p{color:var(--graphite);font-size:15.5px;max-width:24em}
 
-/* skills */
-.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
-.chips li{border:1.5px solid var(--paper);padding:8px 16px;font-weight:600;font-size:15px;transition:background .15s ease,color .15s ease,transform .15s ease}
-.chips li:hover{background:var(--paper);color:var(--ink);transform:translateY(-2px)}
+/* skills — proven live, no percentages */
+.skill-lead{font-size:clamp(20px,2.6vw,30px);font-weight:800;line-height:1.35;max-width:28em;margin-bottom:26px}
+.skill-lead span{background:var(--paper);color:var(--ink);padding:0 8px}
+.skill-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.skill-panel{border:2px solid var(--paper);padding:26px;background:#050505;transition:background .18s ease,color .18s ease,transform .18s ease}
+.skill-panel:hover{background:var(--paper);color:var(--ink);transform:translateY(-4px)}
+.skill-panel .sp-no{font-size:12px;font-weight:800;letter-spacing:.35em;text-transform:uppercase;opacity:.75}
+.skill-panel h3{font-size:clamp(26px,3vw,38px);font-weight:900;font-stretch:115%;text-transform:uppercase;line-height:1.05;margin:10px 0 12px}
+.skill-panel .sp-tools{font-size:17px;font-weight:700;line-height:1.6}
+.skill-panel .sp-proof{margin-top:16px;padding-top:14px;border-top:1.5px dashed currentColor;font-size:15.5px;line-height:1.6}
+.skill-panel .sp-proof strong{text-transform:uppercase;letter-spacing:.12em;font-size:12.5px}
+.skill-panel .sp-proof a{color:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){.skill-grid{grid-template-columns:1fr}.skill-panel{padding:22px}}
 
 /* certificates — film strip */
 .cert-intro{color:var(--graphite);max-width:44em;margin-bottom:18px}
@@ -786,19 +795,6 @@ body.egg-on main{filter:invert(1)}
 }
 .service:hover h3::after{transform:scaleX(1);transform-origin:0 50%}
 
-/* --- skill bars: the proficiency reel --- */
-.bars{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:14px 44px}
-.bar-row{display:grid;grid-template-columns:118px 1fr 44px;align-items:center;gap:12px}
-.bar-row .bar-name{font-weight:700;font-size:14px}
-.bar-track{height:12px;border:1.5px solid var(--paper);position:relative;overflow:hidden;background:rgba(255,255,255,.06)}
-.bar-fill{
-  position:absolute;inset:0;width:0;background:var(--paper);
-  background-image:repeating-linear-gradient(90deg,transparent 0 10px,rgba(0,0,0,.22) 10px 12px);
-  transition:width 1.15s cubic-bezier(.2,.7,.2,1);
-}
-.bar-row .bar-val{font-weight:800;font-size:14px;font-variant-numeric:tabular-nums;text-align:right}
-.bars.in .bar-fill{width:var(--w)}
-@media (max-width:760px){.bars{grid-template-columns:1fr}}
 
 /* --- certificates: true film strip (auto-scroll + drag, sprockets, frame numbers) --- */
 .strip-on .cert-controls{display:flex}
@@ -860,7 +856,6 @@ body.egg-on main{filter:invert(1)}
 @media (prefers-reduced-motion:reduce){
   .hero-spot,.trail-dot{display:none!important}
   .credits-view{height:auto;-webkit-mask-image:none;mask-image:none}
-  .bar-fill{transition:none}
 }
 
 /* ================= v6 upgrade layer: pass 2 — title card, dust, viewfinder, slate, shutters, filter, journey, lightbox ================= */
@@ -1308,23 +1303,34 @@ html{scrollbar-width:thin;scrollbar-color:#ffffff #000000}
   <section id="skills" class="section" data-ghost="Tools">
     <div class="section-head">
       <h2>Skills</h2>
-      <p>The toolbox behind the projects above.</p>
+      <p>Not claimed. Proven — in live projects.</p>
     </div>
-    <ul class="chips">
-      <li>JavaScript</li><li>TypeScript</li><li>HTML/CSS</li><li>Python</li><li>Dart / Flutter</li>
-      <li>Svelte</li><li>Next.js</li><li>Supabase</li><li>Firebase</li><li>Vercel</li><li>MediaPipe / AI</li>
-    </ul>
-    <div class="bars" id="skillBars" aria-label="Skill proficiency">
-      <div class="bar-row"><span class="bar-name">JavaScript</span><span class="bar-track"><span class="bar-fill" style="--w:92%"></span></span><span class="bar-val" data-val="92">0%</span></div>
-      <div class="bar-row"><span class="bar-name">TypeScript</span><span class="bar-track"><span class="bar-fill" style="--w:88%"></span></span><span class="bar-val" data-val="88">0%</span></div>
-      <div class="bar-row"><span class="bar-name">HTML / CSS</span><span class="bar-track"><span class="bar-fill" style="--w:90%"></span></span><span class="bar-val" data-val="90">0%</span></div>
-      <div class="bar-row"><span class="bar-name">Dart / Flutter</span><span class="bar-track"><span class="bar-fill" style="--w:85%"></span></span><span class="bar-val" data-val="85">0%</span></div>
-      <div class="bar-row"><span class="bar-name">Firebase</span><span class="bar-track"><span class="bar-fill" style="--w:90%"></span></span><span class="bar-val" data-val="90">0%</span></div>
-      <div class="bar-row"><span class="bar-name">Supabase</span><span class="bar-track"><span class="bar-fill" style="--w:88%"></span></span><span class="bar-val" data-val="88">0%</span></div>
-      <div class="bar-row"><span class="bar-name">Next.js</span><span class="bar-track"><span class="bar-fill" style="--w:82%"></span></span><span class="bar-val" data-val="82">0%</span></div>
-      <div class="bar-row"><span class="bar-name">Svelte</span><span class="bar-track"><span class="bar-fill" style="--w:84%"></span></span><span class="bar-val" data-val="84">0%</span></div>
-      <div class="bar-row"><span class="bar-name">Python</span><span class="bar-track"><span class="bar-fill" style="--w:75%"></span></span><span class="bar-val" data-val="75">0%</span></div>
-      <div class="bar-row"><span class="bar-name">MediaPipe / AI</span><span class="bar-track"><span class="bar-fill" style="--w:86%"></span></span><span class="bar-val" data-val="86">0%</span></div>
+    <p class="skill-lead">No percentages. <span>Every skill below is proven</span> in a live website you can open.</p>
+    <div class="skill-grid">
+      <article class="skill-panel">
+        <p class="sp-no">Act 01 · Websites</p>
+        <h3>Build Websites</h3>
+        <p class="sp-tools">HTML · CSS · JavaScript · TypeScript · React · Next.js · SvelteKit · Tailwind CSS</p>
+        <p class="sp-proof"><strong>Proof live:</strong> <a href="https://all-free-things-nikith.vercel.app/" target="_blank" rel="noopener">All Free Things</a> · <a href="https://study-lens-nikith.vercel.app/" target="_blank" rel="noopener">StudyLens</a> · this portfolio</p>
+      </article>
+      <article class="skill-panel">
+        <p class="sp-no">Act 02 · Apps</p>
+        <h3>Build Apps</h3>
+        <p class="sp-tools">Flutter · Dart · Android APK · PWA · responsive phone-first design</p>
+        <p class="sp-proof"><strong>Proof live:</strong> <a href="https://skillswap-campus-e41d7.web.app/" target="_blank" rel="noopener">SkillSwap</a> web + Android app, same account</p>
+      </article>
+      <article class="skill-panel">
+        <p class="sp-no">Act 03 · Backend</p>
+        <h3>Login &amp; Data</h3>
+        <p class="sp-tools">Firebase Auth · Firestore · Supabase · PostgreSQL · SQL · REST APIs · admin panels</p>
+        <p class="sp-proof"><strong>Proof live:</strong> <a href="https://central-library-6feaf.web.app/" target="_blank" rel="noopener">Central Library</a> · <a href="https://projectdefense-xi.vercel.app/" target="_blank" rel="noopener">ProjectDefense</a> · SkillSwap chat &amp; sessions</p>
+      </article>
+      <article class="skill-panel">
+        <p class="sp-no">Act 04 · AI &amp; Ship</p>
+        <h3>AI + Go Live</h3>
+        <p class="sp-tools">AI integration · MediaPipe hand tracking · Python · Git/GitHub · Vercel · SEO / AEO / GEO</p>
+        <p class="sp-proof"><strong>Proof live:</strong> <a href="https://air-draw-pro-72a8c.web.app/" target="_blank" rel="noopener">AirDraw Pro</a> · <a href="https://alex-ai-0gxa.onrender.com/" target="_blank" rel="noopener">Alex AI</a> · 10 live websites</p>
+      </article>
     </div>
     <div class="terminal" aria-hidden="true">
       <div class="term-head"><span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span><span>nikith@portfolio: ~</span></div>
@@ -1612,7 +1618,7 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
     {sel: ".featured", cls: "rv-clip"},
     {sel: ".row", cls: "rv-up", stagger: true},
     {sel: ".service", cls: "rv-up", stagger: true},
-    {sel: ".chips li", cls: "rv-scale", stagger: true},
+    {sel: ".skill-panel", cls: "rv-scale", stagger: true},
     {sel: ".cert-intro", cls: "rv-up"},
     {sel: ".cert-card", cls: "rv-up", stagger: true},
     {sel: ".contact-photo", cls: "rv-left"},
@@ -2444,33 +2450,6 @@ available for projects &amp; collaborations</code><span class="term-caret"></spa
       var s = Math.floor(el) % 60, m = Math.floor(el / 60) % 60, h = Math.floor(el / 3600) % 24;
       tcText.textContent = pad(h) + ":" + pad(m) + ":" + pad(s) + ":" + pad(fr);
     }, 42);
-  }
-
-  /* --- skill bars: fill + count when scrolled into view --- */
-  var bars = document.getElementById("skillBars");
-  if(bars){
-    var vals = bars.querySelectorAll(".bar-val");
-    function fillBars(){
-      bars.classList.add("in");
-      vals.forEach(function(v){
-        var target = parseInt(v.getAttribute("data-val"), 10) || 0;
-        if(reduce){ v.textContent = target + "%"; return; }
-        var start = null;
-        function step(ts){
-          if(!start) start = ts;
-          var p = Math.min(1, (ts - start) / 1150);
-          v.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + "%";
-          if(p < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      });
-    }
-    if("IntersectionObserver" in window){
-      var bio = new IntersectionObserver(function(en){
-        if(en[0].isIntersecting){ fillBars(); bio.disconnect(); }
-      }, {threshold: 0.3});
-      bio.observe(bars);
-    } else fillBars();
   }
 
   if(reduce) return;
