@@ -28,7 +28,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - SHOP — https://shop-xi-pink.vercel.app/ (multi-shop retail POS & ERP with GST billing, inventory and payroll)
 - Alex AI — https://alex-ai-0gxa.onrender.com/ (JARVIS-style personal AI assistant with voice, memory and web search)
 - StudyLens — https://study-lens-nikith.vercel.app/ (free all-in-one study app: camera OCR, spaced-repetition flashcards, quiz generator, planner, focus timer, offline PWA; GitHub: https://github.com/nikithpadmanabhuni/studylens)
-- IsItReal — https://isitreal-nikith.vercel.app/ (free scam checker: paste message/link/job offer or scan screenshot/QR, SCAM/SUSPICIOUS/LOOKS REAL in 8 languages, rescue guide, official worldwide cyber-security links; GitHub: https://github.com/nikithpadmanabhuni/isitreal)
+- All Free Things — https://all-free-things-nikith.vercel.app/ (free courses, free AI websites, student offers, tested links, daily updates; GitHub: https://github.com/nikithpadmanabhuni/all-free-things)
 - Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
 
 ## Certifications (12)

@@ -25,7 +25,7 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 - [Alex AI](https://alex-ai-0gxa.onrender.com/) — JARVIS-style personal AI assistant with voice and web search
 - [StudyLens](https://study-lens-nikith.vercel.app/) — free all-in-one study app: camera OCR, spaced-repetition flashcards, quizzes, planner, focus timer ([GitHub](https://github.com/nikithpadmanabhuni/studylens))
 
-- [IsItReal](https://isitreal-nikith.vercel.app/) — free scam checker for everyone: message/link/job/screenshot/QR check in 8 languages ([GitHub](https://github.com/nikithpadmanabhuni/isitreal))
+- [All Free Things](https://all-free-things-nikith.vercel.app/) — free courses, free AI websites, student offers, tested daily ([GitHub](https://github.com/nikithpadmanabhuni/all-free-things))
 
 ## Deploy
 
