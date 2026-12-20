@@ -64,3 +64,5 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Live websites: 10
 - Certifications: 13 (7 from IIT Bombay)
 - Languages: English, Telugu, Hindi
+
+Security: /.well-known/security.txt — contact hjkg67773@gmail.com. We never ask for OTPs or passwords by chat, call or email.
