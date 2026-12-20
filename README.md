@@ -4,7 +4,7 @@
 
 🌐 **Live website: https://nikithpadmanabhuni.vercel.app/**
 
-This is the source code of the official portfolio website of **Nikith Padmanabhuni** — projects, skills, 12 certificates, and a working contact form.
+This is the source code of the official portfolio website of **Nikith Padmanabhuni** — projects, skills, 13 certificates, and a working contact form.
 
 ## Connect with Nikith Padmanabhuni
 

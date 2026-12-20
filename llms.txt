@@ -4,7 +4,7 @@
 
 ## Who he is
 
-Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 10 live websites and holds 12 certifications, including 7 from IIT Bombay and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
+Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 10 live websites and holds 13 certifications, including 7 from IIT Bombay, Adobe Making Accessible Designs, and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
 
 ## Services
 
@@ -31,7 +31,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - All Free Things — https://all-free-things-nikith.vercel.app/ (60 tested free links: free courses, free AI websites, student offers, daily updates; GitHub: https://github.com/nikithpadmanabhuni/all-free-things)
 - Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
 
-## Certifications (12, strongest first)
+## Certifications (13, strongest first)
 
 - Ruby — IIT Bombay — 96.67% (Sep 2026)
 - HTML — IIT Bombay — 90% (Mar 2026)
@@ -44,6 +44,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Zscaler Cyber Academy — Introduction to Networking for Cyber Professionals (EDU-101)
 - NASSCOM IT-ITeS SSC — Digital Edge 101 (Feb 2026)
 - Microsoft Learn — Configure a Semantic Model (Jan 2026)
+- Adobe — Making Accessible Designs (Dec 2026)
 - Python 3.4.3 — IIT Bombay — 60% (Feb 2026)
 
 ## Contact
@@ -61,5 +62,5 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Title: Web & App Developer — Building with AI
 - Education: B.Tech, Computer Science, PACE Institute of Technology & Sciences, Ongole (expected 2028)
 - Live websites: 10
-- Certifications: 12 (7 from IIT Bombay)
+- Certifications: 13 (7 from IIT Bombay)
 - Languages: English, Telugu, Hindi
