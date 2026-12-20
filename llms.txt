@@ -66,3 +66,5 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Languages: English, Telugu, Hindi
 
 Security: /.well-known/security.txt — contact hjkg67773@gmail.com. We never ask for OTPs or passwords by chat, call or email.
+
+Hire: Nikith Padmanabhuni is available evenings/weekends for web/app projects — contact via https://nikithpadmanabhuni.vercel.app/#contact (10 live websites, 13 certifications).
