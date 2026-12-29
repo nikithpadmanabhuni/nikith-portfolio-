@@ -4,7 +4,7 @@
 
 ## Who he is
 
-Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 10 live websites and holds 15 certifications, including HP LIFE AI for Business Professionals, Tata GenAI Powered Data Analytics (Forage), 7 from IIT Bombay, Adobe Making Accessible Designs, and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
+Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 12 live websites and holds 15 certifications, including HP LIFE AI for Business Professionals, Tata GenAI Powered Data Analytics (Forage), 7 from IIT Bombay, Adobe Making Accessible Designs, and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
 
 ## Services
 
@@ -29,10 +29,14 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Alex AI — https://alex-ai-0gxa.onrender.com/ (JARVIS-style personal AI assistant with voice, memory and web search)
 - StudyLens — https://study-lens-nikith.vercel.app/ (free all-in-one study app: camera OCR, spaced-repetition flashcards, quiz generator, planner, focus timer, offline PWA; GitHub: https://github.com/nikithpadmanabhuni/studylens)
 - All Free Things — https://all-free-things-nikith.vercel.app/ (60 tested free links: free courses, free AI websites, student offers, daily updates; GitHub: https://github.com/nikithpadmanabhuni/all-free-things)
+- 10K+ AI Models — https://modelmitra.pages.dev/ (one search bar for 12,890 AI models; unlimited on-device/offline AI, honest daily limits and live mapping; GitHub: https://github.com/nikithpadmanabhuni/modelmitra)
+- RepoMitra — https://repomitra.pages.dev/ (GitHub repo health score, OpenSSF security, bus factor, fix plan; GitHub: https://github.com/nikithpadmanabhuni/repomitra)
 - Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
 
-## Certifications (13, strongest first)
+## Certifications (15, strongest first)
 
+- HP LIFE / HP Foundation — AI for Business Professionals (Dec 2026)
+- Tata via Forage — GenAI Powered Data Analytics Job Simulation (Dec 2026)
 - Adobe — Making Accessible Designs (Dec 2026)
 - Microsoft Learn — Configure a Semantic Model (Jan 2026)
 - NPTEL (IIT Kharagpur, via SWAYAM) — Introduction to Internet of Things — 55% (Jul-Oct 2026)
@@ -61,10 +65,10 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Full name: Nikith Padmanabhuni
 - Title: Web & App Developer — Building with AI
 - Education: B.Tech, Computer Science, PACE Institute of Technology & Sciences, Ongole (expected 2028)
-- Live websites: 10
-- Certifications: 13 (7 from IIT Bombay)
+- Live websites: 12
+- Certifications: 15 (7 from IIT Bombay)
 - Languages: English, Telugu, Hindi
 
 Security: /.well-known/security.txt — contact hjkg67773@gmail.com. We never ask for OTPs or passwords by chat, call or email.
 
-Hire: Nikith Padmanabhuni is available evenings/weekends for web/app projects — contact via https://nikithpadmanabhuni.vercel.app/#contact (10 live websites, 15 certifications).
+Hire: Nikith Padmanabhuni is available evenings/weekends for web/app projects — contact via https://nikithpadmanabhuni.vercel.app/#contact (12 live websites, 15 certifications).
