@@ -4,7 +4,7 @@
 
 ## Who he is
 
-Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 10 live websites and holds 14 certifications, including Tata GenAI Powered Data Analytics (Forage), 7 from IIT Bombay, Adobe Making Accessible Designs, and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
+Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 10 live websites and holds 15 certifications, including HP LIFE AI for Business Professionals, Tata GenAI Powered Data Analytics (Forage), 7 from IIT Bombay, Adobe Making Accessible Designs, and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
 
 ## Services
 
@@ -67,4 +67,4 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 
 Security: /.well-known/security.txt — contact hjkg67773@gmail.com. We never ask for OTPs or passwords by chat, call or email.
 
-Hire: Nikith Padmanabhuni is available evenings/weekends for web/app projects — contact via https://nikithpadmanabhuni.vercel.app/#contact (10 live websites, 14 certifications).
+Hire: Nikith Padmanabhuni is available evenings/weekends for web/app projects — contact via https://nikithpadmanabhuni.vercel.app/#contact (10 live websites, 15 certifications).
