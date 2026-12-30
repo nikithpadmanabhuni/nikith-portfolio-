@@ -28,9 +28,9 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - SHOP — https://shop-xi-pink.vercel.app/ (multi-shop retail POS & ERP with GST billing, inventory and payroll)
 - Alex AI — https://alex-ai-0gxa.onrender.com/ (JARVIS-style personal AI assistant with voice, memory and web search)
 - StudyLens — https://study-lens-nikith.vercel.app/ (free all-in-one study app: camera OCR, spaced-repetition flashcards, quiz generator, planner, focus timer, offline PWA; GitHub: https://github.com/nikithpadmanabhuni/studylens)
-- All Free Things — https://all-free-things-nikith.vercel.app/ (60 tested free links: free courses, free AI websites, student offers, daily updates; GitHub: https://github.com/nikithpadmanabhuni/all-free-things)
-- 10K+ AI Models — https://10k-ai-models.pages.dev/ (one search bar for 12,890 AI models; unlimited on-device/offline AI, honest daily limits and live mapping; GitHub: https://github.com/nikithpadmanabhuni/modelmitra)
-- RepoMitra — https://repomitra.pages.dev/ (GitHub repo health score, OpenSSF security, bus factor, fix plan; GitHub: https://github.com/nikithpadmanabhuni/repomitra)
+- All Free Things — https://all-free-things-nikith.vercel.app/ (161 tested free links: free courses, free AI websites, student offers, daily updates; GitHub: https://github.com/nikithpadmanabhuni/all-free-things)
+- 10K+ AI Models — https://10k-ai-models.pages.dev/ (one search bar for 12,924 AI models; unlimited on-device/offline AI, honest daily limits and live mapping; GitHub: https://github.com/nikithpadmanabhuni/modelmitra)
+- RepoMitra — https://repomitra.pages.dev/ (GitHub repo health score, OpenSSF security, bus factor, fix plan, free login; GitHub: https://github.com/nikithpadmanabhuni/repomitra)
 - Portfolio (this site) — https://nikithpadmanabhuni.vercel.app/
 
 ## Certifications (15, strongest first)
