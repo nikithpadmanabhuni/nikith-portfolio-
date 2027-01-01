@@ -32,3 +32,5 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 ## Deploy
 
 Deployed on Vercel (free tier) — every push to `main` auto-deploys to https://nikithpadmanabhuni.vercel.app/.
+
+Also: NASA Adopt a Pixel souvenir certificate (pixel 02122710, Jan 2027) — souvenir keepsake, not counted in the 15 certifications.
