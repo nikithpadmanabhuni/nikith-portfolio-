@@ -25,7 +25,7 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 - [Alex AI](https://alex-ai-0gxa.onrender.com/) — JARVIS-style personal AI assistant with voice and web search
 - [StudyLens](https://study-lens-nikith.vercel.app/) — free all-in-one study app: camera OCR, spaced-repetition flashcards, quizzes, planner, focus timer ([GitHub](https://github.com/nikithpadmanabhuni/studylens))
 
-- [All Free Things](https://all-free-things-nikith.vercel.app/) — 169 tested free links — free courses, free AI websites, student offers, tested daily ([GitHub](https://github.com/nikithpadmanabhuni/all-free-things))
+- [All Free Things](https://all-free-things-nikith.vercel.app/) — 174 tested free links — free courses, free AI websites, student offers, tested daily ([GitHub](https://github.com/nikithpadmanabhuni/all-free-things))
 - [10K+ AI Models](https://10k-ai-models.pages.dev/) — one search bar for 12,935 AI models, laptop-only website, no Install app, 7 offline models
 - [RepoMitra](https://repomitra.pages.dev/) — v0.11.0, installable phone app, unlimited usage, GitHub repo health score
 
