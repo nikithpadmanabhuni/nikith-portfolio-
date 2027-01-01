@@ -57,6 +57,7 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 - Portfolio contact form: https://nikithpadmanabhuni.vercel.app/#contact
 - LinkedIn: https://www.linkedin.com/in/nikith-padmanabhuni-a3137b312/
 - GitHub: https://github.com/nikithpadmanabhuni
+- YouTube: MinuteMind AI — Daily AI Shorts — https://www.youtube.com/@MinuteMindAIDaily
 - Facebook: https://www.facebook.com/profile.php?id=61597209383918
 - Location: Ongole, Andhra Pradesh, India (works remotely)
 
