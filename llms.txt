@@ -4,7 +4,7 @@
 
 ## Who he is
 
-Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 12 live websites and holds 16 certifications, including HP LIFE AI for Business Professionals, Tata GenAI Powered Data Analytics (Forage), 7 from IIT Bombay, Adobe Making Accessible Designs, IBM SQL and Relational Databases 101, and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
+Nikith Padmanabhuni is a Web & App Developer from Ongole, Andhra Pradesh, India, who builds websites and apps with AI. He is a B.Tech Computer Science student at PACE Institute of Technology & Sciences, Ongole (expected graduation 2028). He has shipped 12 live websites and holds 17 certifications, including Adobe Making Accessible Designs, Tata GenAI Powered Data Analytics (Forage), HP LIFE AI for Business Professionals, IBM SQL and Relational Databases 101, Deloitte Australia Data Analytics Job Simulation (Forage), 7 from IIT Bombay, and NPTEL Introduction to Internet of Things. He is available for projects, internships, and collaborations, and works remotely with clients anywhere.
 
 ## Services
 
@@ -72,6 +72,6 @@ HTML, CSS, JavaScript, TypeScript, Python, SQL, Flutter, Firebase (Auth, Firesto
 
 Security: /.well-known/security.txt — contact hjkg67773@gmail.com. We never ask for OTPs or passwords by chat, call or email.
 
-Hire: Nikith Padmanabhuni is available evenings/weekends for web/app projects — contact via https://nikithpadmanabhuni.vercel.app/#contact (12 live websites, 16 certifications).
+Hire: Nikith Padmanabhuni is available evenings/weekends for web/app projects — contact via https://nikithpadmanabhuni.vercel.app/#contact (12 live websites, 17 certifications).
 
-Also: NASA Adopt a Pixel souvenir certificate (pixel 02122710, Jan 2027) — souvenir keepsake, not counted in the 16 certifications.
+Also: NASA Adopt a Pixel souvenir certificate (pixel 02122710, Jan 2027) — souvenir keepsake, not counted in the 17 certifications.

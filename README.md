@@ -4,7 +4,7 @@
 
 🌐 **Live website: https://nikithpadmanabhuni.vercel.app/**
 
-This is the source code of the official portfolio website of **Nikith Padmanabhuni** — projects, skills, 16 certificates, and a working contact form.
+This is the source code of the official portfolio website of **Nikith Padmanabhuni** — projects, skills, 17 certificates, and a working contact form.
 
 ## Connect with Nikith Padmanabhuni
 
@@ -33,4 +33,4 @@ This is the source code of the official portfolio website of **Nikith Padmanabhu
 
 Deployed on Vercel (free tier) — every push to `main` auto-deploys to https://nikithpadmanabhuni.vercel.app/.
 
-Also: NASA Adopt a Pixel souvenir certificate (pixel 02122710, Jan 2027) — souvenir keepsake, not counted in the 16 certifications.
+Also: NASA Adopt a Pixel souvenir certificate (pixel 02122710, Jan 2027) — souvenir keepsake, not counted in the 17 certifications.
